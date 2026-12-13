@@ -170,7 +170,7 @@ Re-ran the matrix against the patched image on `localhost:3203`:
 
 - **Hosted URL:** `https://dropoff-ryanhenderson.fly.dev/` (Fly.io, region iad)
 - **Date/time PoC verified:** 2026-12-13 (local Docker, original vs. patched)
-- **Commit hash of the patch:** _`<fill in after the patch commit>`_
+- **Commit hash of the patch:** `35f75bf`
   (repo: `https://github.com/ryanhson/dropoff`)
 
 ### Optional hardening (beyond the required fix)
