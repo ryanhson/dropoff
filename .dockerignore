@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+data/dropoff.db
+data/uploads/*
+!data/uploads/.gitkeep
+data/private/*
+!data/private/.gitkeep
+.git
+.env
+.DS_Store
